@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nova Fashion - Discover modern fashion and timeless style.">
+<title>Nova Fashion | Style Your Story</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#faf9f6;color:#202020}
+header{background:#171717;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#d8ad76}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{min-height:530px;background:linear-gradient(90deg,#171717dc,#17171730),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400') center/cover;display:flex;align-items:center;padding:70px 8%;color:white}
+.hero-content{max-width:560px}
+.hero h1{font-size:clamp(42px,7vw,70px);line-height:1.1;margin-bottom:20px}
+.hero p{font-size:18px;margin-bottom:28px}
+.btn{display:inline-block;background:#d8ad76;color:#171717;padding:14px 25px;border:0;border-radius:4px;text-decoration:none;font-weight:bold;cursor:pointer}
+section{padding:65px 8%;text-align:center}
+h2{font-size:34px;margin-bottom:12px}
+.sub{color:#777;margin-bottom:35px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:25px}
+.product{background:white;text-align:left;border:1px solid #eee;padding-bottom:18px}
+.product img{width:100%;height:260px;object-fit:cover}
+.product h3,.product p{margin:12px 15px}
+.price{color:#a56c32;font-weight:bold}
+.product button{margin-left:15px;padding:10px 15px;background:#171717;color:white;border:0;border-radius:3px;cursor:pointer}
+.about{background:#eee8df}
+.about p{max-width:700px;margin:15px auto;color:#555;line-height:1.8}
+.contact{background:#171717;color:white}
+.contact p{margin:15px 0 25px;color:#ccc}
+footer{background:#101010;color:#aaa;text-align:center;padding:22px;font-size:13px}
+#cart-message{margin-top:20px;font-weight:bold;color:#9b622a}
+@media(max-width:600px){
+header{justify-content:center}
+nav a{margin:0 7px}
+.hero{min-height:430px;padding:60px 7%}
+section{padding:50px 6%}
+.product img{height:230px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">NOVA <span>FASHION</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>Style Your Story.</h1>
+<p>Discover modern fashion, timeless looks and everyday essentials made for your style.</p>
+<a href="#shop" class="btn">Explore Collection</a>
+</div>
+</div>
+
+<section id="shop">
+<h2>Our Collection</h2>
+<p class="sub">Fresh styles. Beautiful details. Your next favorite look.</p>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Classic white t-shirt">
+<h3>Classic T-Shirt</h3>
+<p>Comfortable everyday style.</p>
+<p class="price">Rs. 1,500</p>
+<button onclick="addCart('Classic T-Shirt')">Add to Cart</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=700" alt="Blue denim jeans">
+<h3>Denim Jeans</h3>
+<p>Modern fit for every day.</p>
+<p class="price">Rs. 2,800</p>
+<button onclick="addCart('Denim Jeans')">Add to Cart</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Fashion outfit">
+<h3>Casual Outfit</h3>
+<p>Effortless style and comfort.</p>
+<p class="price">Rs. 3,500</p>
+<button onclick="addCart('Casual Outfit')">Add to Cart</button>
+</div>
+</div>
+<p id="cart-message" aria-live="polite"></p>
+</section>
+
+<section class="about" id="about">
+<h2>About Nova</h2>
+<p>Nova Fashion celebrates individuality and confidence. We bring together modern trends and timeless essentials to help everyone express their unique style.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2>Find Your Style</h2>
+<p>Explore the collection and discover something you love.</p>
+<a class="btn" href="#shop">Shop Collection</a>
+</section>
+
+<footer>© 2026 Nova Fashion. Demo website by Shani Web Labs.</footer>
+
+<script>
+function addCart(product){
+document.getElementById('cart-message').textContent =
+product + ' added to demo cart! Thank you for shopping with Nova Fashion.';
+}
+</script>
+</body>
+</html>
