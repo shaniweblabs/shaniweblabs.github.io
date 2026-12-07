@@ -4,117 +4,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shani Web Labs builds modern websites and digital experiences for growing businesses.">
+  <meta name="theme-color" content="#080E1C">
+  <meta name="description" content="Shani Web Labs creates modern, responsive websites and digital experiences for growing businesses.">
+  <meta name="keywords" content="Shani Web Labs, web development, website design, landing pages">
+  <meta name="author" content="Shani">
   <title>Shani Web Labs | Your Vision, Our Code</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080E1C'/%3E%3Ctext x='50' y='70' font-size='65' font-weight='bold' text-anchor='middle' fill='%2322D3EE'%3ES%3C/text%3E%3C/svg%3E">
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
     body {
-      font-family: Arial, sans-serif;
-      background: #0B1120;
-      color: #F8FAFC;
-      line-height: 1.7;
+      font-family:Arial,Helvetica,sans-serif;
+      background:#080E1C;
+      color:#F8FAFC;
+      line-height:1.7;
     }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1100px, 90%); margin: auto; }
+    a { text-decoration:none; color:inherit; }
+    .container { width:min(1120px,90%); margin:auto; }
     header {
-      padding: 20px 0;
-      border-bottom: 1px solid #1e293b;
-      position: sticky;
-      top: 0;
-      background: rgba(11,17,32,.96);
-      z-index: 10;
+      position:sticky; top:0; z-index:99;
+      background:rgba(8,14,28,.94);
+      backdrop-filter:blur(14px);
+      border-bottom:1px solid #1C2A40;
     }
     nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      flex-wrap: wrap;
+      min-height:76px; display:flex;
+      align-items:center; justify-content:space-between;
+      gap:20px; flex-wrap:wrap;
     }
-    .logo { font-size: 21px; font-weight: bold; }
-    .logo span { color: #22D3EE; }
-    .navlinks { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; }
-    .navlinks a:hover { color: #22D3EE; }
-    .hero { padding: 100px 0 90px; text-align: center; }
-    .tag {
-      color: #22D3EE;
-      letter-spacing: 3px;
-      font-size: 12px;
-      font-weight: bold;
+    .logo { font-size:21px; font-weight:800; letter-spacing:.5px; }
+    .logo span { color:#22D3EE; }
+    .links { display:flex; gap:23px; flex-wrap:wrap; }
+    .links a { font-size:13px; color:#CBD5E1; }
+    .links a:hover { color:#22D3EE; }
+    .hero {
+      padding:105px 0 95px;
+      text-align:center;
+      background:radial-gradient(ellipse at 50% 0%,#12345A 0%,#080E1C 65%);
+    }
+    .eyebrow {
+      display:inline-block; color:#67E8F9;
+      border:1px solid #164E63;
+      background:#0B2638;
+      border-radius:30px; padding:7px 16px;
+      font-size:11px; font-weight:bold;
+      letter-spacing:2px;
     }
     h1 {
-      font-size: clamp(38px, 8vw, 68px);
-      line-height: 1.12;
-      margin: 22px 0;
+      font-size:clamp(42px,8vw,76px);
+      line-height:1.08; letter-spacing:-2px;
+      margin:27px 0 20px;
     }
-    h1 span, .blue { color: #22D3EE; }
+    .gradient {
+      background:linear-gradient(90deg,#22D3EE,#60A5FA,#818CF8);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
     .hero p {
-      color: #94A3B8;
-      max-width: 620px;
-      margin: 0 auto 30px;
+      color:#A7B5C8; max-width:650px;
+      margin:0 auto 30px; font-size:16px;
     }
     .btn {
-      display: inline-block;
-      background: linear-gradient(90deg, #0EA5E9, #6366F1);
-      padding: 13px 25px;
-      border-radius: 8px;
-      font-weight: bold;
-      margin: 5px;
+      display:inline-block; padding:13px 23px;
+      border-radius:8px; font-weight:bold;
+      font-size:14px; margin:5px;
+      background:linear-gradient(100deg,#0284C7,#4F46E5);
+      transition:.25s;
     }
+    .btn:hover { transform:translateY(-3px); }
     .btn-outline {
-      border: 1px solid #22D3EE;
-      color: #22D3EE;
-      padding: 12px 24px;
-      border-radius: 8px;
-      display: inline-block;
-      margin: 5px;
+      display:inline-block; padding:12px 23px;
+      border:1px solid #22D3EE;
+      color:#67E8F9; border-radius:8px;
+      font-size:14px; margin:5px;
     }
-    section { padding: 65px 0; }
-    .section-title { text-align: center; font-size: 32px; margin-bottom: 12px; }
-    .section-desc {
-      text-align: center;
-      color: #94A3B8;
-      margin: 0 auto 35px;
-      max-width: 600px;
+    section { padding:78px 0; }
+    .section-heading { text-align:center; margin-bottom:40px; }
+    .section-heading small {
+      color:#22D3EE; letter-spacing:2px;
+      font-weight:bold; font-size:11px;
+    }
+    .section-heading h2 {
+      font-size:clamp(29px,5vw,40px);
+      margin:9px 0;
+    }
+    .section-heading p {
+      color:#94A3B8; max-width:610px;
+      margin:auto; font-size:14px;
     }
     .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:20px;
     }
     .card {
-      background: #111c30;
-      border: 1px solid #24344d;
-      border-radius: 13px;
-      padding: 25px;
+      background:linear-gradient(145deg,#122039,#0D1729);
+      border:1px solid #263954;
+      padding:27px; border-radius:15px;
+      transition:.25s;
     }
-    .card h3 { color: #22D3EE; margin-bottom: 10px; }
-    .card p { color: #94A3B8; font-size: 14px; }
+    .card:hover {
+      transform:translateY(-5px);
+      border-color:#0EA5E9;
+    }
+    .symbol {
+      width:47px; height:47px;
+      display:grid; place-items:center;
+      background:#0B3046; color:#67E8F9;
+      border-radius:12px; font-size:22px;
+      margin-bottom:18px;
+    }
+    .card h3 { font-size:18px; margin-bottom:10px; }
+    .card p { color:#9AAAC0; font-size:13px; }
     .about {
-      background: #101a2c;
-      border-top: 1px solid #24344d;
-      border-bottom: 1px solid #24344d;
+      background:#0D1729;
+      border-top:1px solid #1E3048;
+      border-bottom:1px solid #1E3048;
     }
-    .about p {
-      color: #B6C3D5;
-      max-width: 760px;
-      margin: auto;
-      text-align: center;
+    .about-content {
+      max-width:760px; text-align:center;
+      margin:auto;
     }
-    .contact { text-align: center; }
-    .contact p { color: #94A3B8; margin: 15px 0 25px; }
+    .about-content p { color:#A7B5C8; margin-top:15px; }
+    .founder {
+      display:inline-block; margin-top:23px;
+      padding:10px 19px; border-radius:9px;
+      border:1px solid #23435D;
+      color:#67E8F9; font-size:13px;
+    }
+    .contact-box {
+      max-width:750px; margin:auto;
+      padding:45px 25px; text-align:center;
+      border:1px solid #23415D; border-radius:18px;
+      background:radial-gradient(ellipse at top,#12345A,#10192A);
+    }
+    .contact-box p { color:#A7B5C8; margin:12px auto 22px; }
+    .email { color:#67E8F9; font-size:14px; overflow-wrap:anywhere; }
     footer {
-      border-top: 1px solid #24344d;
-      text-align: center;
-      padding: 25px 10px;
-      color: #94A3B8;
-      font-size: 13px;
+      border-top:1px solid #1E3048;
+      text-align:center; padding:27px 12px;
+      color:#8191A7; font-size:12px;
     }
-    @media(max-width: 600px) {
-      .navlinks { gap: 12px; font-size: 12px; }
-      .hero { padding: 75px 0; }
-      section { padding: 50px 0; }
+    footer strong { color:#22D3EE; }
+    @media(max-width:600px) {
+      nav { justify-content:center; padding:15px 0; }
+      .links { justify-content:center; gap:14px; }
+      .hero { padding:75px 0; }
+      section { padding:58px 0; }
+      h1 { letter-spacing:-1px; }
     }
   </style>
 </head>
@@ -123,11 +161,11 @@
 <header>
   <div class="container">
     <nav>
-      <a class="logo" href="#">SHANI <span>WEB LABS.</span></a>
-      <div class="navlinks">
+      <a href="#home" class="logo">SHANI <span>WEB LABS.</span></a>
+      <div class="links">
         <a href="#home">Home</a>
         <a href="#services">Services</a>
-        <a href="#work">Projects</a>
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
@@ -138,54 +176,67 @@
 <main>
   <section class="hero" id="home">
     <div class="container">
-      <div class="tag">BUILD • INNOVATE • GROW</div>
-      <h1>Your Vision,<br><span>Our Code.</span></h1>
+      <div class="eyebrow">BUILD • INNOVATE • GROW</div>
+      <h1>Your Vision,<br><span class="gradient">Our Code.</span></h1>
       <p>
-        We create modern, responsive and professional websites
-        to help businesses build their digital presence and grow online.
+        We build modern, responsive and professional websites
+        that help businesses establish their online presence
+        and turn great ideas into digital experiences.
       </p>
-      <a class="btn" href="#contact">Let's Work Together</a>
-      <a class="btn-outline" href="#work">Explore Projects</a>
+      <a class="btn" href="#contact">Start a Project →</a>
+      <a class="btn-outline" href="#projects">Explore Our Work</a>
     </div>
   </section>
 
   <section id="services">
     <div class="container">
-      <h2 class="section-title">Our Services</h2>
-      <p class="section-desc">Digital solutions designed to move your business forward.</p>
+      <div class="section-heading">
+        <small>WHAT WE DO</small>
+        <h2>Our <span class="gradient">Services</span></h2>
+        <p>Simple, modern and effective digital solutions for your business.</p>
+      </div>
       <div class="grid">
         <div class="card">
+          <div class="symbol">⌘</div>
           <h3>Website Development</h3>
-          <p>Modern and responsive websites for businesses and brands.</p>
+          <p>Responsive and professional websites that represent your brand online.</p>
         </div>
         <div class="card">
+          <div class="symbol">✦</div>
           <h3>Landing Page Design</h3>
-          <p>Clean landing pages designed to present your services effectively.</p>
+          <p>Beautiful landing pages that clearly communicate your products and services.</p>
         </div>
         <div class="card">
+          <div class="symbol">↗</div>
           <h3>Website Redesign</h3>
-          <p>Refresh your online presence with a modern look and feel.</p>
+          <p>Give an existing website a cleaner, fresher and more modern appearance.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="work">
+  <section id="projects">
     <div class="container">
-      <h2 class="section-title">Practice Projects</h2>
-      <p class="section-desc">Sample concepts showcasing the kind of websites we aim to build.</p>
+      <div class="section-heading">
+        <small>OUR PORTFOLIO</small>
+        <h2>Selected <span class="gradient">Concepts</span></h2>
+        <p>Practice concepts showing the types of digital experiences we aim to create.</p>
+      </div>
       <div class="grid">
         <div class="card">
+          <div class="symbol">🍽</div>
           <h3>Restaurant Website</h3>
-          <p>A sample website concept for a modern restaurant.</p>
+          <p>A modern website concept for a restaurant, featuring menu and contact information.</p>
         </div>
         <div class="card">
-          <h3>Clothing Store</h3>
-          <p>A sample online storefront concept for a fashion brand.</p>
+          <div class="symbol">✧</div>
+          <h3>Fashion Store</h3>
+          <p>A stylish storefront concept for a clothing and fashion brand.</p>
         </div>
         <div class="card">
+          <div class="symbol">◈</div>
           <h3>Business Landing Page</h3>
-          <p>A sample landing page for a growing business.</p>
+          <p>A clean business website concept designed to introduce a company's services.</p>
         </div>
       </div>
     </div>
@@ -193,29 +244,47 @@
 
   <section class="about" id="about">
     <div class="container">
-      <h2 class="section-title">About Shani Web Labs</h2>
-      <p>
-        Shani Web Labs is a growing digital brand focused on modern web
-        experiences. Our mission is to turn ideas into useful, attractive
-        and accessible digital solutions.
-        <br><br>
-        We believe every business deserves a strong online presence.
-      </p>
+      <div class="about-content">
+        <div class="section-heading">
+          <small>WHO WE ARE</small>
+          <h2>About <span class="gradient">Shani Web Labs</span></h2>
+        </div>
+        <p>
+          Shani Web Labs is an emerging digital brand focused on
+          modern website design and development. Our goal is to
+          transform ideas into attractive, useful and accessible
+          online experiences.
+        </p>
+        <p>
+          We believe every growing business deserves a professional
+          digital presence. We are building our skills and portfolio
+          one project at a time.
+        </p>
+        <div class="founder">Founded by Shani · Independent Digital Brand</div>
+      </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
+  <section id="contact">
     <div class="container">
-      <h2 class="section-title">Let's Build Something Great</h2>
-      <p>Have a project or an idea? Get in touch with us.</p>
-      <a class="btn" href="mailto:shaniweblabs@gmail.com">Email Us</a>
+      <div class="contact-box">
+        <div class="eyebrow">LET'S CONNECT</div>
+        <h2 style="font-size:clamp(27px,5vw,39px);margin-top:18px;">
+          Have an Idea? <span class="gradient">Let's Build It.</span>
+        </h2>
+        <p>Tell us about your project. Let's discuss how we can bring your vision online.</p>
+        <a class="btn" href="mailto:shaniweblabs@gmail.com?subject=Website%20Project%20Inquiry">Email Shani Web Labs →</a>
+        <br>
+        <a class="email" href="mailto:shaniweblabs@gmail.com">shaniweblabs@gmail.com</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
+  <strong>SHANI WEB LABS</strong><br>
+  Your Vision, Our Code.<br><br>
   © 2026 Shani Web Labs. All rights reserved.
-  <br>Your Vision, Our Code.
 </footer>
 
 </body>
